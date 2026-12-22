@@ -88,10 +88,20 @@
 
 ---
 
-## 📈 My GitHub Journey
+---
+
+## 📊 My GitHub Journey
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mayank700&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mayank700&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="100%" alt="Animated coding journey"/>
+</p>
+
+<p align="center">
+  <b>🚀 Learning every day. Building every day. Growing every day.</b>
 </p>
 
 ---
