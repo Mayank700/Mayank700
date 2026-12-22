@@ -18,17 +18,21 @@
 
 ## ⚡ Quick Bits About Me
 
-<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation"/>
+## ⚡ Quick Bits About Me
 
-- 👨‍💻 B.Tech Computer Science & Engineering Graduate (2026).
-- 🐍 Python Full Stack Developer.
-- 🌱 Currently exploring Django, REST APIs and Backend Development.
-- 💻 Passionate about building web applications.
-- 🧠 Love solving problems and learning new technologies.
-- 🎯 Working towards becoming a skilled Software Developer.
-- ⚡ Believe in learning, building and improving every day.
+<img align="right" width="200" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Funny cat typing on keyboard"/>
+
+- 👨🏻‍💻 **Who I am:** Backend-focused Python Developer working on Full Stack applications.
+- 🌱 **Current Focus:** Django, REST APIs, authentication, databases, and clean backend architecture.
+- 💡 **Mindset:** Build solid systems first, then layer intelligence on top — not the reverse.
+- 🥅 **Next Goal:** Open-source contributions and production-ready backend-heavy projects.
+- ⚡ **Vibe:** Calm mindset, disciplined coding, consistent growth.
 
 <br clear="right"/>
+
+---
+
+
 
 ### 💡 Developer Mindset
 
